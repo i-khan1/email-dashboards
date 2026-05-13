@@ -1,0 +1,142 @@
+﻿[
+    {
+        "Subject":  "Daily BMSY Activity File",
+        "ExpectedTime":  "3:08 AM",
+        "ReceivedTime":  "5/13/2026 2:39 AM",
+        "Status":  "Present",
+        "SortTime":  159.58333333333334
+    },
+    {
+        "Subject":  "GATO File Log Report",
+        "ExpectedTime":  "2:40 AM",
+        "ReceivedTime":  "5/13/2026 2:40 AM",
+        "Status":  "Present",
+        "SortTime":  160.45000000000002
+    },
+    {
+        "Subject":  "Daily SOD Files to Andes Investments Group",
+        "ExpectedTime":  "3:19 AM",
+        "ReceivedTime":  "5/13/2026 2:49 AM",
+        "Status":  "Present",
+        "SortTime":  169.16666666666666
+    },
+    {
+        "Subject":  "Daily SOD Files to ASB Bank Corp",
+        "ExpectedTime":  "3:19 AM",
+        "ReceivedTime":  "5/13/2026 2:49 AM",
+        "Status":  "Present",
+        "SortTime":  169.35
+    },
+    {
+        "Subject":  "Daily SOD Files to Andes Investments Group",
+        "ExpectedTime":  "3:19 AM",
+        "ReceivedTime":  "5/13/2026 2:49 AM",
+        "Status":  "Present",
+        "SortTime":  169.93333333333334
+    },
+    {
+        "Subject":  "Daily SOD Files to ASB Bank Corp",
+        "ExpectedTime":  "3:19 AM",
+        "ReceivedTime":  "5/13/2026 2:50 AM",
+        "Status":  "Present",
+        "SortTime":  170.20000000000002
+    },
+    {
+        "Subject":  "Daily Position File",
+        "ExpectedTime":  "3:20 AM",
+        "ReceivedTime":  "5/13/2026 2:51 AM",
+        "Status":  "Present",
+        "SortTime":  171.83333333333334
+    },
+    {
+        "Subject":  "Daily SOD Files to Andes Investments Group",
+        "ExpectedTime":  "3:19 AM",
+        "ReceivedTime":  "5/13/2026 2:54 AM",
+        "Status":  "Present",
+        "SortTime":  174.6
+    },
+    {
+        "Subject":  "Daily Position File",
+        "ExpectedTime":  "3:20 AM",
+        "ReceivedTime":  "5/13/2026 2:54 AM",
+        "Status":  "Present",
+        "SortTime":  174.71666666666667
+    },
+    {
+        "Subject":  "Daily SOD Files to ASB Bank Corp",
+        "ExpectedTime":  "3:19 AM",
+        "ReceivedTime":  "5/13/2026 2:54 AM",
+        "Status":  "Present",
+        "SortTime":  174.86666666666667
+    },
+    {
+        "Subject":  "Daily SOD Files to Andes Investments Group",
+        "ExpectedTime":  "3:19 AM",
+        "ReceivedTime":  "5/13/2026 2:54 AM",
+        "Status":  "Present",
+        "SortTime":  174.95000000000002
+    },
+    {
+        "Subject":  "Daily SOD Files to ASB Bank Corp",
+        "ExpectedTime":  "3:19 AM",
+        "ReceivedTime":  "5/13/2026 2:55 AM",
+        "Status":  "Present",
+        "SortTime":  175.21666666666667
+    },
+    {
+        "Subject":  "Daily ETB to GTN Middle East",
+        "ExpectedTime":  "3:16 AM",
+        "ReceivedTime":  "5/13/2026 3:03 AM",
+        "Status":  "Present",
+        "SortTime":  183.73333333333335
+    },
+    {
+        "Subject":  "Daily SOD Files MMCD",
+        "ExpectedTime":  "3:17 AM",
+        "ReceivedTime":  "5/13/2026 3:04 AM",
+        "Status":  "Present",
+        "SortTime":  184.3
+    },
+    {
+        "Subject":  "Daily SOD Files for Bull Markets",
+        "ExpectedTime":  "3:17 AM",
+        "ReceivedTime":  "5/13/2026 3:04 AM",
+        "Status":  "Present",
+        "SortTime":  184.5
+    },
+    {
+        "Subject":  "MAXIT Upload Report",
+        "ExpectedTime":  "3:04 AM",
+        "ReceivedTime":  "5/13/2026 3:04 AM",
+        "Status":  "Present",
+        "SortTime":  184.75
+    },
+    {
+        "Subject":  "Daily VCPS Position to Ambrus",
+        "ExpectedTime":  "3:18 AM",
+        "ReceivedTime":  "5/13/2026 3:05 AM",
+        "Status":  "Present",
+        "SortTime":  185.03333333333333
+    },
+    {
+        "Subject":  "Daily SOD to Hexstone Capital LLC",
+        "ExpectedTime":  "3:18 AM",
+        "ReceivedTime":  "5/13/2026 3:05 AM",
+        "Status":  "Present",
+        "SortTime":  185.1
+    },
+    {
+        "Subject":  "Daily SOD to ITG Bahamas Inc",
+        "ExpectedTime":  "3:18 AM",
+        "ReceivedTime":  "5/13/2026 3:05 AM",
+        "Status":  "Present",
+        "SortTime":  185.18333333333334
+    },
+    {
+        "Subject":  "When Issued Report for",
+        "ExpectedTime":  "3:10 AM",
+        "ReceivedTime":  "5/13/2026 3:10 AM",
+        "Status":  "Present",
+        "SortTime":  190.18333333333334
+    }
+]
